@@ -3,7 +3,7 @@
 > **A high-throughput, conflict-aware placement scheduling and real-time disruption management system designed for tier-1 engineering campuses.**
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [![Status](https://img.shields.io/badge/Status-Defense--Ready-success)]()
 
 ---
